@@ -4,7 +4,7 @@ import { getRegistryItems } from './scripts/registry-items.js';
 import { stripSvelteBitsHeader } from './src/lib/utils/svelte-bits-source-header';
 // soon
 // import { output as shadcnSvelteOutput } from '@jsrepo/shadcn-svelte';
-import { output as shadcnOutput } from '@jsrepo/shadcn';
+import { output as shadcnOutput } from '@jsrepo/shadcn-svelte';
 
 export default defineConfig({
 	registry: async ({ cwd }) => ({

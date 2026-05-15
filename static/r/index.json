@@ -1,0 +1,1422 @@
+[
+	{
+		"name": "animated-content",
+		"title": "Animated Content",
+		"type": "registry:component",
+		"description": "Scroll-triggered entrance animation with distance, direction, scale and opacity controls. Powered by GSAP + ScrollTrigger.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "animated-content.json"
+	},
+	{
+		"name": "antigravity",
+		"title": "Antigravity",
+		"type": "registry:component",
+		"description": "Instanced 3D particles that orbit and react to the mouse with wave physics, rendered with three.js.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "antigravity.json"
+	},
+	{
+		"name": "blob-cursor",
+		"title": "Blob Cursor",
+		"type": "registry:component",
+		"description": "Gooey blob cursor with a trail of lagging blobs, smoothed via GSAP.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "blob-cursor.json"
+	},
+	{
+		"name": "click-spark",
+		"title": "Click Spark",
+		"type": "registry:component",
+		"description": "Clickable container that emits radial spark lines on click.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "click-spark.json"
+	},
+	{
+		"name": "crosshair",
+		"title": "Crosshair",
+		"type": "registry:component",
+		"description": "Animated crosshair lines that follow the cursor with subtle SVG turbulence on hover.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "crosshair.json"
+	},
+	{
+		"name": "cubes",
+		"title": "Cubes",
+		"type": "registry:component",
+		"description": "3D cube grid that tilts toward the cursor with optional ripple-on-click and idle drift.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "cubes.json"
+	},
+	{
+		"name": "electric-border",
+		"title": "Electric Border",
+		"type": "registry:component",
+		"description": "Animated electric arcs around rounded rectangle borders rendered to canvas with noise displacement.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "electric-border.json"
+	},
+	{
+		"name": "fade-content",
+		"title": "Fade Content",
+		"type": "registry:component",
+		"description": "Scroll-triggered fade-in (with optional blur) entrance using GSAP + ScrollTrigger, with optional auto-disappearance.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "fade-content.json"
+	},
+	{
+		"name": "ghost-cursor",
+		"title": "Ghost Cursor",
+		"type": "registry:component",
+		"description": "WebGL ghostly cursor trail rendered with three.js + bloom + film grain post-processing.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "ghost-cursor.json"
+	},
+	{
+		"name": "glare-hover",
+		"title": "Glare Hover",
+		"type": "registry:component",
+		"description": "Hover-triggered moving glare highlight across a card.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "glare-hover.json"
+	},
+	{
+		"name": "gradual-blur",
+		"title": "Gradual Blur",
+		"type": "registry:component",
+		"description": "Multi-layer gradient-masked backdrop blur for soft fade-out edges (top/bottom/left/right).",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "gradual-blur.json"
+	},
+	{
+		"name": "image-trail",
+		"title": "Image Trail",
+		"type": "registry:component",
+		"description": "Mouse trail of images with 8 visually distinct GSAP variants.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "image-trail.json"
+	},
+	{
+		"name": "laser-flow",
+		"title": "Laser Flow",
+		"type": "registry:component",
+		"description": "Volumetric laser beam with wisps and tilting fog volume, rendered with three.js raw shader.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "laser-flow.json"
+	},
+	{
+		"name": "logo-loop",
+		"title": "Logo Loop",
+		"type": "registry:component",
+		"description": "Smooth, infinite, pause-on-hover marquee for partner logos with optional fade-out edges.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "logo-loop.json"
+	},
+	{
+		"name": "magic-rings",
+		"title": "Magic Rings",
+		"type": "registry:component",
+		"description": "WebGL2 concentric ring animation with mouse parallax, hover scale, and click burst. Real three.js shader.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "magic-rings.json"
+	},
+	{
+		"name": "magnet",
+		"title": "Magnet",
+		"type": "registry:component",
+		"description": "Magnetic pull effect that attracts content toward the cursor when nearby.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "magnet.json"
+	},
+	{
+		"name": "magnet-lines",
+		"title": "Magnet Lines",
+		"type": "registry:component",
+		"description": "A grid of small line segments that rotate to face the cursor.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "magnet-lines.json"
+	},
+	{
+		"name": "meta-balls",
+		"title": "Meta Balls",
+		"type": "registry:component",
+		"description": "Animated metaballs (gooey blob field) with cursor interaction, rendered with OGL shader.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "meta-balls.json"
+	},
+	{
+		"name": "metallic-paint",
+		"title": "Metallic Paint",
+		"type": "registry:component",
+		"description": "Image-driven liquid metallic paint shader (WebGL2) with depth field solved via SOR relaxation.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "metallic-paint.json"
+	},
+	{
+		"name": "noise",
+		"title": "Noise",
+		"type": "registry:component",
+		"description": "Full-viewport animated film-grain canvas overlay.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "noise.json"
+	},
+	{
+		"name": "orbit-images",
+		"title": "Orbit Images",
+		"type": "registry:component",
+		"description": "Images orbiting along a configurable SVG path (ellipse, circle, star, heart, infinity, wave, custom).",
+		"dependencies": [
+			"motion"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "orbit-images.json"
+	},
+	{
+		"name": "pixel-trail",
+		"title": "Pixel Trail",
+		"type": "registry:component",
+		"description": "Pixelated mouse trail with optional gooey blend, rendered with three.js + a canvas-based trail texture.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "pixel-trail.json"
+	},
+	{
+		"name": "pixel-transition",
+		"title": "Pixel Transition",
+		"type": "registry:component",
+		"description": "Hover/click reveal that transitions between two contents through a randomized pixel grid effect.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "pixel-transition.json"
+	},
+	{
+		"name": "ribbons",
+		"title": "Ribbons",
+		"type": "registry:component",
+		"description": "Colorful spring-driven ribbon trails following the cursor, rendered with OGL polylines.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "ribbons.json"
+	},
+	{
+		"name": "shape-blur",
+		"title": "Shape Blur",
+		"type": "registry:component",
+		"description": "Mouse-reactive blurred SDF shapes (rounded rect, circle, ring, triangle) rendered with three.js.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "shape-blur.json"
+	},
+	{
+		"name": "splash-cursor",
+		"title": "Splash Cursor",
+		"type": "registry:component",
+		"description": "Liquid splash burst at cursor with curling ripples and waves.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "splash-cursor.json"
+	},
+	{
+		"name": "star-border",
+		"title": "Star Border",
+		"type": "registry:component",
+		"description": "Button-like wrapper with two animated radial-gradient sweeps tracing the top and bottom border.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "star-border.json"
+	},
+	{
+		"name": "sticker-peel",
+		"title": "Sticker Peel",
+		"type": "registry:component",
+		"description": "Draggable sticker that peels off on hover, with SVG specular lighting and drop shadow filters.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "sticker-peel.json"
+	},
+	{
+		"name": "target-cursor",
+		"title": "Target Cursor",
+		"type": "registry:component",
+		"description": "Custom spinning crosshair cursor that snaps to corners of elements matching a selector when hovered.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "target-cursor.json"
+	},
+	{
+		"name": "aurora",
+		"title": "Aurora",
+		"type": "registry:component",
+		"description": "WebGL aurora background with configurable color stops, amplitude, blend and speed. Real OGL shader, not a CSS gradient.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "aurora.json"
+	},
+	{
+		"name": "balatro",
+		"title": "Balatro",
+		"type": "registry:component",
+		"description": "Swirling pixel-painted Balatro-style WebGL background with mouse interaction.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "balatro.json"
+	},
+	{
+		"name": "ballpit",
+		"title": "Ballpit",
+		"type": "registry:component",
+		"description": "Interactive 3D ball pit using Three.js physics.",
+		"dependencies": [
+			"three",
+			"gsap",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "ballpit.json"
+	},
+	{
+		"name": "beams",
+		"title": "Beams",
+		"type": "registry:component",
+		"description": "Light beams animated with noise displacement.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "beams.json"
+	},
+	{
+		"name": "color-bends",
+		"title": "Color Bends",
+		"type": "registry:component",
+		"description": "Three.js shader background with warped color bands, pointer parallax, noise, and rotation controls.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "color-bends.json"
+	},
+	{
+		"name": "dark-veil",
+		"title": "Dark Veil",
+		"type": "registry:component",
+		"description": "Dark veil WebGL background with hue shift, scanlines, noise and warp controls.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "dark-veil.json"
+	},
+	{
+		"name": "dither",
+		"title": "Dither",
+		"type": "registry:component",
+		"description": "Bayer-dithered animated wave field.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "dither.json"
+	},
+	{
+		"name": "dot-field",
+		"title": "Dot Field",
+		"type": "registry:component",
+		"description": "Interactive dotted canvas background with cursor bulge, glow, sparkle, and wave controls.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "dot-field.json"
+	},
+	{
+		"name": "dot-grid",
+		"title": "Dot Grid",
+		"type": "registry:component",
+		"description": "Interactive grid of dots with cursor proximity highlighting and shockwave click physics.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "dot-grid.json"
+	},
+	{
+		"name": "evil-eye",
+		"title": "Evil Eye",
+		"type": "registry:component",
+		"description": "Reactive evil eye background with cursor-tracked pupil.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "evil-eye.json"
+	},
+	{
+		"name": "faulty-terminal",
+		"title": "Faulty Terminal",
+		"type": "registry:component",
+		"description": "OGL terminal-style shader background with scanlines, glitches, curvature, mouse reaction, and load animation.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "faulty-terminal.json"
+	},
+	{
+		"name": "floating-lines",
+		"title": "Floating Lines",
+		"type": "registry:component",
+		"description": "Layered animated wave lines with parallax & bend.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "floating-lines.json"
+	},
+	{
+		"name": "galaxy",
+		"title": "Galaxy",
+		"type": "registry:component",
+		"description": "Animated galaxy of twinkling stars.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "galaxy.json"
+	},
+	{
+		"name": "gradient-blinds",
+		"title": "Gradient Blinds",
+		"type": "registry:component",
+		"description": "Animated gradient blinds with spotlight tracking.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "gradient-blinds.json"
+	},
+	{
+		"name": "grainient",
+		"title": "Grainient",
+		"type": "registry:component",
+		"description": "Animated WebGL2 grainy gradient.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "grainient.json"
+	},
+	{
+		"name": "grid-distortion",
+		"title": "Grid Distortion",
+		"type": "registry:component",
+		"description": "Image grid distortion driven by mouse movement.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "grid-distortion.json"
+	},
+	{
+		"name": "grid-motion",
+		"title": "Grid Motion",
+		"type": "registry:component",
+		"description": "Grid that pans with mouse position, powered by GSAP.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "grid-motion.json"
+	},
+	{
+		"name": "grid-scan",
+		"title": "Grid Scan",
+		"type": "registry:component",
+		"description": "Animated 3D grid scan with bloom and chromatic aberration. Optional face tracking via face-api.js.",
+		"dependencies": [
+			"three",
+			"postprocessing",
+			"face-api.js",
+			"three@^0.184.0",
+			"postprocessing@^6.39.1",
+			"face-api.js@^0.22.2"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "grid-scan.json"
+	},
+	{
+		"name": "hyperspeed",
+		"title": "Hyperspeed",
+		"type": "registry:component",
+		"description": "Three.js hyperspeed road background with bloom, SMAA, distortion presets, animated light trails, and hold-to-accelerate interaction.",
+		"dependencies": [
+			"three",
+			"postprocessing",
+			"postprocessing@^6.39.1",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "hyperspeed.json"
+	},
+	{
+		"name": "iridescence",
+		"title": "Iridescence",
+		"type": "registry:component",
+		"description": "Animated iridescent WebGL background with optional mouse parallax.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "iridescence.json"
+	},
+	{
+		"name": "letter-glitch",
+		"title": "Letter Glitch",
+		"type": "registry:component",
+		"description": "Cascading glitchy letter grid background.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "letter-glitch.json"
+	},
+	{
+		"name": "light-pillar",
+		"title": "LightPillar",
+		"type": "registry:component",
+		"description": "Volumetric raymarched light pillar.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "light-pillar.json"
+	},
+	{
+		"name": "light-rays",
+		"title": "Light Rays",
+		"type": "registry:component",
+		"description": "Animated volumetric light rays rendered with OGL.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "light-rays.json"
+	},
+	{
+		"name": "lightning",
+		"title": "Lightning",
+		"type": "registry:component",
+		"description": "Procedural lightning bolt WebGL background.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "lightning.json"
+	},
+	{
+		"name": "line-waves",
+		"title": "Line Waves",
+		"type": "registry:component",
+		"description": "Warped line waves background powered by OGL.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "line-waves.json"
+	},
+	{
+		"name": "liquid-chrome",
+		"title": "Liquid Chrome",
+		"type": "registry:component",
+		"description": "Liquid chrome animated WebGL background with mouse and touch interaction.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "liquid-chrome.json"
+	},
+	{
+		"name": "liquid-ether",
+		"title": "Liquid Ether",
+		"type": "registry:component",
+		"description": "Interactive liquid shader with flowing distortion and customizable colors.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "liquid-ether.json"
+	},
+	{
+		"name": "orb",
+		"title": "Orb",
+		"type": "registry:component",
+		"description": "Dreamy hue-shifting orb with hover interaction.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "orb.json"
+	},
+	{
+		"name": "particles",
+		"title": "Particles",
+		"type": "registry:component",
+		"description": "OGL-based 3D point cloud particles with hover interaction.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "particles.json"
+	},
+	{
+		"name": "pixel-blast",
+		"title": "PixelBlast",
+		"type": "registry:component",
+		"description": "Pixelated dithered shape field with ripples and liquid distortion.",
+		"dependencies": [
+			"three",
+			"postprocessing",
+			"three@^0.184.0",
+			"postprocessing@^6.39.1"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "pixel-blast.json"
+	},
+	{
+		"name": "pixel-snow",
+		"title": "Pixel Snow",
+		"type": "registry:component",
+		"description": "Volumetric pixel snowfall background.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "pixel-snow.json"
+	},
+	{
+		"name": "plasma",
+		"title": "Plasma",
+		"type": "registry:component",
+		"description": "Volumetric plasma WebGL2 background with optional mouse interaction and color tinting.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "plasma.json"
+	},
+	{
+		"name": "plasma-wave",
+		"title": "Plasma Wave",
+		"type": "registry:component",
+		"description": "Raymarched plasma wave background.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "plasma-wave.json"
+	},
+	{
+		"name": "prism",
+		"title": "Prism",
+		"type": "registry:component",
+		"description": "Animated raymarched prism with hue and bloom.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "prism.json"
+	},
+	{
+		"name": "prismatic-burst",
+		"title": "PrismaticBurst",
+		"type": "registry:component",
+		"description": "Volumetric ray burst with bend and color gradient.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "prismatic-burst.json"
+	},
+	{
+		"name": "radar",
+		"title": "Radar",
+		"type": "registry:component",
+		"description": "Radar sweep background rendered with OGL.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "radar.json"
+	},
+	{
+		"name": "ripple-grid",
+		"title": "Ripple Grid",
+		"type": "registry:component",
+		"description": "Animated rippling grid background powered by OGL with mouse interaction.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "ripple-grid.json"
+	},
+	{
+		"name": "shape-grid",
+		"title": "Shape Grid",
+		"type": "registry:component",
+		"description": "Animated grid of squares, hexagons, circles, or triangles with hover trail and configurable scroll direction.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "shape-grid.json"
+	},
+	{
+		"name": "silk",
+		"title": "Silk",
+		"type": "registry:component",
+		"description": "Silk-like animated WebGL background using a Three.js shader plane.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "silk.json"
+	},
+	{
+		"name": "soft-aurora",
+		"title": "Soft Aurora",
+		"type": "registry:component",
+		"description": "Soft aurora bands rendered with OGL using Perlin noise.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "soft-aurora.json"
+	},
+	{
+		"name": "threads",
+		"title": "Threads",
+		"type": "registry:component",
+		"description": "Animated WebGL line/threads background with mouse parallax.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "threads.json"
+	},
+	{
+		"name": "waves",
+		"title": "Waves",
+		"type": "registry:component",
+		"description": "Perlin-noise wavy line grid that reacts to the cursor.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "waves.json"
+	},
+	{
+		"name": "animated-list",
+		"title": "Animated List",
+		"type": "registry:component",
+		"description": "Scroll-aware list with item-by-item scale + fade transitions and keyboard navigation.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "animated-list.json"
+	},
+	{
+		"name": "border-glow",
+		"title": "Border Glow",
+		"type": "registry:component",
+		"description": "Card with directional, edge-sensitive mesh-gradient border glow that follows the pointer.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "border-glow.json"
+	},
+	{
+		"name": "bounce-cards",
+		"title": "Bounce Cards",
+		"type": "registry:component",
+		"description": "GSAP-powered card stack with elastic intro animation and optional hover-to-spread.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "bounce-cards.json"
+	},
+	{
+		"name": "bubble-menu",
+		"title": "Bubble Menu",
+		"type": "registry:component",
+		"description": "Pill-style overlay nav with staggered GSAP bubble entrance animation.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "bubble-menu.json"
+	},
+	{
+		"name": "card-nav",
+		"title": "Card Nav",
+		"type": "registry:component",
+		"description": "Expandable navbar with three reveal cards animated by GSAP.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "card-nav.json"
+	},
+	{
+		"name": "card-swap",
+		"title": "Card Swap",
+		"type": "registry:component",
+		"description": "Three-card stack that auto-cycles with skewed perspective transforms (GSAP).",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "card-swap.json"
+	},
+	{
+		"name": "carousel",
+		"title": "Carousel",
+		"type": "registry:component",
+		"description": "Draggable carousel with spring snap, autoplay, optional loop, and 3D rotateY parallax.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "carousel.json"
+	},
+	{
+		"name": "chroma-grid",
+		"title": "Chroma Grid",
+		"type": "registry:component",
+		"description": "Card grid with cursor-following spotlight reveal of color from a desaturated overlay (GSAP).",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "chroma-grid.json"
+	},
+	{
+		"name": "circular-gallery",
+		"title": "Circular Gallery",
+		"type": "registry:component",
+		"description": "WebGL bent gallery with momentum scroll, picture-frame distortion, and titles.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "circular-gallery.json"
+	},
+	{
+		"name": "counter",
+		"title": "Counter",
+		"type": "registry:component",
+		"description": "Animated rolling-digit counter with spring physics (motion).",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "counter.json"
+	},
+	{
+		"name": "decay-card",
+		"title": "Decay Card",
+		"type": "registry:component",
+		"description": "Image card that warps with SVG turbulence + displacement, lerped to cursor velocity (GSAP).",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "decay-card.json"
+	},
+	{
+		"name": "dock",
+		"title": "Dock",
+		"type": "registry:component",
+		"description": "macOS-style magnification dock with spring physics. Each item scales smoothly based on cursor distance.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "dock.json"
+	},
+	{
+		"name": "dome-gallery",
+		"title": "Dome Gallery",
+		"type": "registry:component",
+		"description": "Draggable 3D image dome with momentum, click-to-enlarge, and dome blur overlays.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "dome-gallery.json"
+	},
+	{
+		"name": "elastic-slider",
+		"title": "Elastic Slider",
+		"type": "registry:component",
+		"description": "Slider that stretches with overshoot decay and bounce-back spring (motion).",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "elastic-slider.json"
+	},
+	{
+		"name": "flowing-menu",
+		"title": "Flowing Menu",
+		"type": "registry:component",
+		"description": "Vertical menu where rows reveal an animated marquee from the closest edge on hover (GSAP).",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "flowing-menu.json"
+	},
+	{
+		"name": "flying-posters",
+		"title": "Flying Posters",
+		"type": "registry:component",
+		"description": "3D posters rotate on scroll infinitely.",
+		"dependencies": [
+			"ogl",
+			"ogl@^1.0.11"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "flying-posters.json"
+	},
+	{
+		"name": "folder",
+		"title": "Folder",
+		"type": "registry:component",
+		"description": "Click to open a folder, fanning out paper snippets that follow the cursor on hover.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "folder.json"
+	},
+	{
+		"name": "glass-icons",
+		"title": "Glass Icons",
+		"type": "registry:component",
+		"description": "Floating glass-effect icon buttons with skewed gradient cards behind a frosted face.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "glass-icons.json"
+	},
+	{
+		"name": "glass-surface",
+		"title": "Glass Surface",
+		"type": "registry:component",
+		"description": "Liquid-glass surface using SVG displacement filters and chromatic offset.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "glass-surface.json"
+	},
+	{
+		"name": "gooey-nav",
+		"title": "Gooey Nav",
+		"type": "registry:component",
+		"description": "Pill-style nav with a gooey, particle-bursting active highlight powered by SVG-style filter blur+contrast.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "gooey-nav.json"
+	},
+	{
+		"name": "infinite-menu",
+		"title": "Infinite Menu",
+		"type": "registry:component",
+		"description": "Spherical icosahedron menu rendered with WebGL2 + instanced disc atlas, dragged via arcball physics.",
+		"dependencies": [
+			"gl-matrix",
+			"gl-matrix@^3.4.4"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "infinite-menu.json"
+	},
+	{
+		"name": "magic-bento",
+		"title": "Magic Bento",
+		"type": "registry:component",
+		"description": "Bento grid with spotlight, particle stars, border glow, tilt, and magnetism.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "magic-bento.json"
+	},
+	{
+		"name": "masonry",
+		"title": "Masonry",
+		"type": "registry:component",
+		"description": "Animated responsive masonry grid with GSAP entrance and hover effects.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "masonry.json"
+	},
+	{
+		"name": "model-viewer",
+		"title": "Model Viewer",
+		"type": "registry:component",
+		"description": "Interactive GLTF/GLB/FBX/OBJ model viewer with orbit, parallax, and hover effects.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "model-viewer.json"
+	},
+	{
+		"name": "pill-nav",
+		"title": "Pill Nav",
+		"type": "registry:component",
+		"description": "Animated pill-shaped nav with circular GSAP hover and mobile menu.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "pill-nav.json"
+	},
+	{
+		"name": "pixel-card",
+		"title": "Pixel Card",
+		"type": "registry:component",
+		"description": "Card with shimmering pixel canvas effect on hover/focus.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "pixel-card.json"
+	},
+	{
+		"name": "profile-card",
+		"title": "Profile Card",
+		"type": "registry:component",
+		"description": "Holographic profile card with pointer/device-orientation tilt and animated shine.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "profile-card.json"
+	},
+	{
+		"name": "reflective-card",
+		"title": "Reflective Card",
+		"type": "registry:component",
+		"description": "Webcam-fed metallic glass card using SVG turbulence and specular lighting filters.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "reflective-card.json"
+	},
+	{
+		"name": "scroll-stack",
+		"title": "Scroll Stack",
+		"type": "registry:component",
+		"description": "Scroll-driven card stack with pin/scale/blur/rotation, powered by Lenis smooth-scroll.",
+		"dependencies": [
+			"lenis",
+			"lenis@^1.3.23"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "scroll-stack.json"
+	},
+	{
+		"name": "spotlight-card",
+		"title": "Spotlight Card",
+		"type": "registry:component",
+		"description": "Card with a soft radial spotlight that follows the cursor.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "spotlight-card.json"
+	},
+	{
+		"name": "stack",
+		"title": "Stack",
+		"type": "registry:component",
+		"description": "Draggable card stack with spring rotation and send-to-back interaction.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "stack.json"
+	},
+	{
+		"name": "staggered-menu",
+		"title": "Staggered Menu",
+		"type": "registry:component",
+		"description": "Full-screen staggered slide-in menu with layered colors and GSAP timelines.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "staggered-menu.json"
+	},
+	{
+		"name": "stepper",
+		"title": "Stepper",
+		"type": "registry:component",
+		"description": "Animated multi-step form with sliding step content and round step indicators.",
+		"dependencies": [
+			"motion"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "stepper.json"
+	},
+	{
+		"name": "tilted-card",
+		"title": "Tilted Card",
+		"type": "registry:component",
+		"description": "3D tilt-on-mouse card with spring physics and a cursor-following caption.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "tilted-card.json"
+	},
+	{
+		"name": "ascii-text",
+		"title": "ASCII Text",
+		"type": "registry:component",
+		"description": "Renders text with an animated ASCII background for a retro feel.",
+		"dependencies": [
+			"three",
+			"three@^0.184.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "ascii-text.json"
+	},
+	{
+		"name": "blur-text",
+		"title": "Blur Text",
+		"type": "registry:component",
+		"description": "Per-word/letter blur-in animation triggered when scrolled into view, with configurable direction, easing and stepped keyframes.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "blur-text.json"
+	},
+	{
+		"name": "circular-text",
+		"title": "Circular Text",
+		"type": "registry:component",
+		"description": "Layouts characters around a circle with optional rotation animation.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "circular-text.json"
+	},
+	{
+		"name": "count-up",
+		"title": "Count Up",
+		"type": "registry:component",
+		"description": "Spring-animated number counter that counts up (or down) when scrolled into view, with configurable spring physics, delay, and number formatting.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "count-up.json"
+	},
+	{
+		"name": "curved-loop",
+		"title": "Curved Loop",
+		"type": "registry:component",
+		"description": "Marquee text rendered along a curved SVG path that scrolls infinitely and can be dragged for interactive control.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "curved-loop.json"
+	},
+	{
+		"name": "decrypted-text",
+		"title": "Decrypted Text",
+		"type": "registry:component",
+		"description": "Scrambled-character reveal effect that decrypts a string on hover, click, or scroll-into-view, with sequential or random iteration modes.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "decrypted-text.json"
+	},
+	{
+		"name": "falling-text",
+		"title": "Falling Text",
+		"type": "registry:component",
+		"description": "Characters fall with gravity + bounce creating a playful entrance.",
+		"dependencies": [
+			"matter-js",
+			"matter-js@^0.20.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "falling-text.json"
+	},
+	{
+		"name": "fuzzy-text",
+		"title": "Fuzzy Text",
+		"type": "registry:component",
+		"description": "Canvas-rendered text that displaces pixel rows or columns on every frame to create a fuzzy/static distortion, with hover, click, and glitch modes.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "fuzzy-text.json"
+	},
+	{
+		"name": "glitch-text",
+		"title": "Glitch Text",
+		"type": "registry:component",
+		"description": "RGB-split glitch effect on text using clip-path keyframe animation, with optional hover-only mode.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "glitch-text.json"
+	},
+	{
+		"name": "gradient-text",
+		"title": "Gradient Text",
+		"type": "registry:component",
+		"description": "Animated multi-color gradient text with optional border, direction, yoyo and pause-on-hover.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "gradient-text.json"
+	},
+	{
+		"name": "rotating-text",
+		"title": "Rotating Text",
+		"type": "registry:component",
+		"description": "Cycles through an array of phrases with per-character stagger animations on entry and exit, driven by motion springs.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "rotating-text.json"
+	},
+	{
+		"name": "scrambled-text",
+		"title": "Scrambled Text",
+		"type": "registry:component",
+		"description": "Detects cursor position and applies a distortion effect to text.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "scrambled-text.json"
+	},
+	{
+		"name": "scroll-float",
+		"title": "Scroll Float",
+		"type": "registry:component",
+		"description": "Scroll-triggered floating text animation with per-character stagger.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "scroll-float.json"
+	},
+	{
+		"name": "scroll-reveal",
+		"title": "Scroll Reveal",
+		"type": "registry:component",
+		"description": "Words reveal in sequence as the container scrolls into view, with optional rotation and blur tied to the scroll position.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "scroll-reveal.json"
+	},
+	{
+		"name": "shiny-text",
+		"title": "Shiny Text",
+		"type": "registry:component",
+		"description": "Animated shiny gradient sweep across text, with yoyo + direction controls.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "shiny-text.json"
+	},
+	{
+		"name": "shuffle",
+		"title": "Shuffle",
+		"type": "registry:component",
+		"description": "Per-character shuffle animation: each letter slides through interim glyphs before settling on its final character, with hover replay and ScrollTrigger entrance.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "shuffle.json"
+	},
+	{
+		"name": "split-text",
+		"title": "Split Text",
+		"type": "registry:component",
+		"description": "Splits text into characters / words for staggered entrance animation.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "split-text.json"
+	},
+	{
+		"name": "text-cursor",
+		"title": "Text Cursor",
+		"type": "registry:component",
+		"description": "Trail of repeating text glyphs that follows the cursor, optionally rotating to match direction and floating with random keyframes.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "text-cursor.json"
+	},
+	{
+		"name": "text-pressure",
+		"title": "Text Pressure",
+		"type": "registry:component",
+		"description": "Variable-font heading where each character reacts to cursor proximity by morphing its width, weight, italic and opacity axes.",
+		"dependencies": [],
+		"registryDependencies": [],
+		"relativeUrl": "text-pressure.json"
+	},
+	{
+		"name": "text-type",
+		"title": "Text Type",
+		"type": "registry:component",
+		"description": "Typewriter effect that types and deletes through one or more sentences with a configurable cursor, blink rate, variable speed, and color rotation.",
+		"dependencies": [
+			"gsap",
+			"gsap@^3.15.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "text-type.json"
+	},
+	{
+		"name": "true-focus",
+		"title": "True Focus",
+		"type": "registry:component",
+		"description": "Applies dynamic blur / clarity based over a series of words in order.",
+		"dependencies": [
+			"motion",
+			"motion@^12.38.0"
+		],
+		"registryDependencies": [],
+		"relativeUrl": "true-focus.json"
+	}
+]
